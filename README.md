@@ -1,16 +1,47 @@
-# React + Vite
+# ♿ Samarth AI — Next-Gen AI Multimodal Accessibility Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **Empowering inclusive digital experiences through real-time vision scanning, natural speech processing, and context-aware assistance.**
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Overview
 
-## React Compiler
+**Samarth AI** is an intelligent web application designed to break visual and digital barriers for users needing assistive technology. By combining modern front-end frameworks with Google’s multimodal **Gemini API**, Samarth AI enables users to perceive, navigate, and interact with physical surroundings and web content through voice command and real-time computer vision.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **👁️ Multimodal Vision Scanning:** Analyzes live webcams or uploaded imagery to generate descriptive audio summaries of visual contexts, text, or obstacles.
+* **🗣️ Hands-Free Speech Interaction:** Complete voice navigation and audio feedback using real-time speech-to-text and text-to-speech pipelines.
+* **⚡ Low-Latency Processing:** Optimized Express/Node.js proxy backend ensures smooth, secure relay of vision inputs directly to the Gemini API.
+* **🎨 Accessible First UI:** High-contrast user interface, screen-reader friendly DOM tree structures, and keyboard-first accessibility shortcuts.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React.js, JavaScript (ES6+), HTML5, CSS3 / Tailwind CSS
+* **Backend:** Node.js, Express.js
+* **AI Engine:** Google Gemini Multimodal API (Vision & Language)
+* **Speech Integration:** Web Speech API (Speech Recognition & SpeechSynthesis)
+* **Version Control:** Git & GitHub (`Harsh-Kr3/Samarth-AI`)
+
+---
+
+## 🚀 Getting Started
+
+Follow these steps to set up and run Samarth AI locally on your development environment.
+
+### Prerequisites
+
+* Node.js (v18.0.0 or higher)
+* npm or yarn
+* Google Gemini API Key
+
+### Installation
+
+1. **Clone the Repository:**
+   ```bash
+   git clone [https://github.com/Harsh-Kr3/Samarth-AI.git](https://github.com/Harsh-Kr3/Samarth-AI.git)
+   cd Samarth-AI
