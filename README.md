@@ -27,21 +27,3 @@
 * **Speech Integration:** Web Speech API (Speech Recognition & SpeechSynthesis)
 * **Version Control:** Git & GitHub (`Harsh-Kr3/Samarth-AI`)
 
----
-
-## 🚀 Getting Started
-
-Follow these steps to set up and run Samarth AI locally on your development environment.
-
-### Prerequisites
-
-* Node.js (v18.0.0 or higher)
-* npm or yarn
-* Google Gemini API Key
-
-### Installation
-
-1. **Clone the Repository:**
-   ```bash
-   git clone [https://github.com/Harsh-Kr3/Samarth-AI.git](https://github.com/Harsh-Kr3/Samarth-AI.git)
-   cd Samarth-AI
