@@ -1,29 +1,50 @@
-# ♿ Samarth AI — Next-Gen AI Multimodal Accessibility Platform
+# Samarth AI
 
-> **Empowering inclusive digital experiences through real-time vision scanning, natural speech processing, and context-aware assistance.**
+A multilingual web app that helps blind and visually impaired users understand their surroundings and read text, using the camera, voice and Google's Gemini API.
 
----
+## Features
 
-## 📌 Overview
+- **Scan surroundings:** describes what the camera sees, including object positions and distance.
+- **Read text:** reads text from the camera or an uploaded image.
+- **Voice control:** say "Samarth, I need help" and move around the app by voice.
+- **Languages:** English, Hindi, Bengali, Tamil, Telugu and Marathi.
 
-**Samarth AI** is an intelligent web application designed to break visual and digital barriers for users needing assistive technology. By combining modern front-end frameworks with Google’s multimodal **Gemini API**, Samarth AI enables users to perceive, navigate, and interact with physical surroundings and web content through voice command and real-time computer vision.
+## Tech stack
 
----
+- React 19 and Vite
+- Google Gemini API
+- Web Speech API (speech recognition and speech synthesis)
 
-## ✨ Key Features
+## Getting started
 
-* **👁️ Multimodal Vision Scanning:** Analyzes live webcams or uploaded imagery to generate descriptive audio summaries of visual contexts, text, or obstacles.
-* **🗣️ Hands-Free Speech Interaction:** Complete voice navigation and audio feedback using real-time speech-to-text and text-to-speech pipelines.
-* **⚡ Low-Latency Processing:** Optimized Express/Node.js proxy backend ensures smooth, secure relay of vision inputs directly to the Gemini API.
-* **🎨 Accessible First UI:** High-contrast user interface, screen-reader friendly DOM tree structures, and keyboard-first accessibility shortcuts.
+You need Node.js (20.19+ or 22.12+) and a [Gemini API key](https://aistudio.google.com/apikey).
 
----
+```bash
+git clone https://github.com/Harsh-Kr3/Samarth-AI.git
+cd Samarth-AI
+npm install
+```
 
-## 🛠️ Tech Stack
+Create a file named `.env` in the project root:
 
-* **Frontend:** React.js, JavaScript (ES6+), HTML5, CSS3 / Tailwind CSS
-* **Backend:** Node.js, Express.js
-* **AI Engine:** Google Gemini Multimodal API (Vision & Language)
-* **Speech Integration:** Web Speech API (Speech Recognition & SpeechSynthesis)
-* **Version Control:** Git & GitHub (`Harsh-Kr3/Samarth-AI`)
+```
+VITE_GEMINI_API_KEY=your_key_here
+```
 
+Start the app:
+
+```bash
+npm run dev
+```
+
+Open the address shown in the terminal and allow camera and microphone access. Voice recognition works best in Chrome.
+
+## Limitations
+
+- The API key is used in the browser, so anyone using a deployed copy can see it. Use this setup for local testing only.
+- The voice assistant's conversational replies run in demo mode, as there is no in-app field for an API key yet.
+
+## Roadmap
+
+- Move Gemini calls behind the Express server (`server.js`)
+- Add ISL translator, AAC board and WCAG auditor modules to the app
